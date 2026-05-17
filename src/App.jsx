@@ -6,7 +6,7 @@ import './App.css'
 
 function App() {
 const introMessage =
-    "Hello Rizza, its me Nico. If you are here, it means you want to know why I really like you. I hope after this I can convince you to let me make you my girlfriend ❤️";
+    "Hello Rizza, its me Nico. If you are here, it means you want to know why I really like you. I hope after this I can convince you to let me make you my girlfriend   ❤️";
 
   const reasons = [
     "Because your smile makes my day better.",
