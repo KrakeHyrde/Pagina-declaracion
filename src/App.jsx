@@ -6,7 +6,7 @@ import './App.css'
 
 function App() {
 const introMessage =
-    "Hello Rizza, its me Nico. If you are here, it means you want to know why I really like you. I hope after this I can convince you to let me make you my girlfriend   ❤️";
+    "Hello Honey, its me Nico. If you are here, it means you want to know why I really love you. I hope after this I can convince you and give you assurance   ❤️";
 
   const reasons = [
     "Because your smile makes my day better.",
@@ -37,10 +37,10 @@ const introMessage =
     "Because you notice small details.",
     "Because your happiness matters to me.",
     "Because you make hard days easier.",
-    "Because you are passionate about the things you love.",
+    "Because your screams of crazy makes me feel you are cute.",
     "Because your personality stands out.",
     "Because you have a caring soul.",
-    "Because you are easy to trust.",
+    "Because you change and makes me trust.",
     "Because I love hearing your opinions.",
     "Because you make life feel less lonely.",
     "Because you are naturally lovable.",
@@ -49,21 +49,21 @@ const introMessage =
     "Because God put me on your life on inesperate way.",
     "Because you make me feel appreciated.",
     "Because you always makes a time for talk with me.",
-    "Because you bring peace into my life.",
+    "Because you bring peace into my life (even if we fight hard sometimes).",
     "Because I love the way you express yourself.",
     "Because your smile can change my mood instantly.",
     "Because you make me look forward to tomorrow.",
     "Because you are unique in every way.",
-    "Because you make conversations meaningful.",
+    "Because you have my ring and you give me a ring.",
     "Because your kindness is rare.",
     "Because you are amazing in ways words can’t fully describe.",
     "Because you deserve to be loved deeply.",
     "Because you are beautiful without even trying.",
-    "Because you listen when people talk.",
+    "Because you are my pilipina girlplen.",
     "Because I can see my future with you.",
     "Because you make me feel lucky.",
     "Because I admire your mind.",
-    "Because I know you will do everything for me when you be my gf.",
+    "Because I know you will do everything for me.",
     "Because your happiness makes me happy too.",
     "Because I can be myself around you.",
     "Because your voice stays in my head after we talk.",
@@ -81,7 +81,7 @@ const introMessage =
     "Because your smile is one of my favorite things.",
     "Because you make my world feel brighter.",
     "Because your personality is beautiful.",
-    "Because something called you to answer my message.",
+    "Because something called you to message me again.",
     "Because I never get tired of you.",
     "Because you make little things meaningful.",
     "Because you are giving me the chance to be on your life.",
@@ -90,7 +90,7 @@ const introMessage =
     "Because you are more special than you realize.",
     "Because you bring warmth to my day.",
     "Because you want a future with me.",
-    "Because you make me feel safe emotionally.",
+    "Because you make me feel safe emotionally (even if sometimes im crazy).",
     "Because you are unforgettable.",
     "Because your imperfections make you even more beautiful.",
     "Because you make me genuinely happy.",
@@ -106,9 +106,13 @@ const introMessage =
     "Because you are one of a kind.",
     "Because I cherish every moment with you.",
     "Because you make my heart feel full.",
-    "Because the love we Will feel, Will be the most hard we ever feeled we started loving each other from distance, no physicaly.",
+    "Because the love we feel, Will be the most hard we ever feeled we started loving each other from distance, no physicaly.",
     "Because i have the lucky chance to love you without even touching your skin.",
-    "Because You are You and there are no one else like You."
+    "Because You are You and there are no one else like You.",
+    "So my beautiful pilipina girlplen, Glyde Molato Paglinawan, i hope this makes you enough trust on you to make you stay forever",
+    "To make you Feel my love, my effort, my soul and my assurance",
+    "There will be no one else than you on my life, now and never.",
+    "I love you more than you can even realize"
   ];
 
   const [currentIndex, setCurrentIndex] = useState(-1);
