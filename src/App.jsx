@@ -131,7 +131,7 @@ const introMessage =
 
       <div className="card">
 
-        <h1>100 Reasons Why I Like You ❤️</h1>
+        <h1>100 Reasons Why I Love You ❤️</h1>
 
         <p className="text">
           {currentIndex === -1
